@@ -186,6 +186,9 @@ window.AUTH_CONFIG = {
           "desc": "앞 차수와 고쳐짐 · 남음 · 새로 생김"
         }
       ]
+    },
+    "landing": {
+      "heroMode": "design"
     }
   }
 };
